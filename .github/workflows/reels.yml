@@ -1,1 +1,80 @@
 
+name: IncredMT Marathi Reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Excel Day (2-30)'
+        type: string
+        default: '2'
+        required: true
+  schedule:
+    - cron: '30 9 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: incredmt-reels
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.event_name == 'workflow_dispatch' || vars.ENABLE_DAILY == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Select Excel day
+        id: day
+        env:
+          INPUT_DAY: ${{ inputs.day }}
+          START_DATE: ${{ vars.DAY2_DATE }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os, datetime
+          if os.environ['EVENT_NAME'] == 'workflow_dispatch':
+              day = int(os.environ['INPUT_DAY'])
+          else:
+              start = datetime.date.fromisoformat(os.environ['START_DATE'])
+              today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date()
+              day = 2 + (today - start).days
+          print('Day:', day)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'day={day}\nvalid={str(1<=day<=30).lower()}\n')
+          PY
+
+      - name: System packages
+        if: steps.day.outputs.valid == 'true'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y ffmpeg fonts-noto-core libsndfile1
+
+      - name: Python dependencies
+        if: steps.day.outputs.valid == 'true'
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Generate Marathi voice and MP4
+        if: steps.day.outputs.valid == 'true'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          DAY: ${{ steps.day.outputs.day }}
+        run: python generate.py --day "$DAY"
+
+      - uses: actions/upload-artifact@v4
+        if: steps.day.outputs.valid == 'true'
+        with:
+          name: IncredMT-Day-${{ steps.day.outputs.day }}
+          path: out/
+          retention-days: 2
+
