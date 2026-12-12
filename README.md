@@ -1,2 +1,18 @@
-# IncredMT-Reels
-Incredible Market terminal 
+# IncredMT – Free Marathi Reel generator
+
+Day 1 has already been completed in HeyGen. This separate project prepares Days 2–30 (Day 1 is also included as an optional template). The original Excel workbook is unchanged. `reels_mr.json` contains Marathi adaptations in the exact Excel topic order; unsupported speed, profit, or price claims were softened. Day 8 uses a labelled illustrative dashboard rather than claiming actual live footage. The software does not modify your stock screener or publish anything automatically.
+
+## One-time setup
+1. Download and extract the ZIP. Create a NEW repository named `incredmt-reels` (private recommended). Do not upload these files to the existing website repository. Upload/commit the contents, including the hidden `.github/workflows/reels.yml` file, at the repository root. If the web file uploader omits hidden folders, create `.github/workflows/reels.yml` manually in GitHub using **Add file → Create new file**, then paste its contents.
+2. Sign into https://huggingface.co (free account). Open https://huggingface.co/ai4bharat/indic-parler-tts and accept its model-access conditions. Create a read-only token at https://huggingface.co/settings/tokens with permission to read the gated model. Never share the token in chat or commit it to the repo.
+3. GitHub repository → Settings → Secrets and variables → Actions → Secrets → New repository secret. Name `HF_TOKEN`, value your Hugging Face token.
+4. Actions → IncredMT Marathi Reel → Run workflow. Enter day `2`. Run it manually first. On success, open the workflow run and download the artifact `IncredMT-Day-2` (ZIP), extract the MP4 and caption. Listen to the voice and check the visuals before posting. Model access, dependencies, actual voice quality and CPU runtime are not yet tested on your GitHub account.
+5. Only after the first run succeeds, add Actions repository variables `DAY2_DATE` (date of day 2, YYYY-MM-DD in IST) and `ENABLE_DAILY` = `yes`. Scheduled workflow calculates the day from that date, runs at 15:00 IST (schedules may be delayed), and stops after day 30. If a run fails, rerun that day's number manually. `ENABLE_DAILY` = `no` disables daily generation.
+
+## Costs and limits
+AI4Bharat model is Apache-2.0 licensed but gated; no Azure, HeyGen paid plan or paid TTS API is required. GitHub standard hosted runners are free for public repos; private repos use included minutes and artifact storage, which vary by plan. Check Billing/Usage; keep paid overages disabled or capped at zero where available. The workflow times out after 45 minutes; CPU model inference may be slow or run out of memory. Do not enable paid runners. Public repos expose source files; no need to make your trading website source public. Artifacts expire after 2 days; download and keep copies. GitHub Actions are not a guaranteed real-time service. No talking presenter is generated. No automated social publishing has been connected: use Meta Business Suite to post/schedule the MP4 and caption manually until a supported authorized publishing workflow is configured.
+
+## Local preview / test
+Install FFmpeg, Noto Devanagari fonts, and Pillow with RAQM, NumPy. `python generate.py --day 2 --preview` produces a deliberately SILENT visual test (not a finished reel). Production command: `python generate.py --day 2` with HF_TOKEN and dependencies installed (see workflow). Graphics are illustrative; check actual narration and Marathi rendering before publishing. Use only assets you have rights to use. No guaranteed returns or stock recommendations are included.
+
+References: https://huggingface.co/ai4bharat/indic-parler-tts ; https://docs.github.com/en/billing/concepts/product-billing/github-actions

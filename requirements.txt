@@ -1,0 +1,6 @@
+Pillow>=10,<13
+numpy<2
+soundfile
+sentencepiece
+protobuf
+git+https://github.com/huggingface/parler-tts.git

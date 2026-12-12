@@ -1,0 +1,302 @@
+[
+  {
+    "day": 1,
+    "topic": "Intro",
+    "hook": "चार्ट पाहण्यात खूप वेळ जातो?",
+    "body": "प्रत्येक स्टॉकचा चार्ट वेगवेगळा पाहण्याऐवजी, इन्क्रेड एम टी वर आपल्या निकषांनुसार स्टॉक्स शॉर्टलिस्ट करा. मार्केट डॅशबोर्ड आणि टेक्निकल इंडिकेटर्स एकाच ठिकाणी.",
+    "label": "स्टॉक शॉर्टलिस्टिंग",
+    "source_hook": "Tired of checking 100 charts every day?",
+    "source_script": "IncredMT gives you market data and analytics in one place. Scan stocks, track trends and save hours every day. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 2,
+    "topic": "Screener basics",
+    "hook": "स्टॉक स्क्रीनर म्हणजे काय?",
+    "body": "स्टॉक स्क्रीनर आपल्या निवडलेल्या निकषांनुसार शेअर्सची यादी तयार करतो. फिल्टर्स निवडा, निकाल तपासा आणि पुढील अभ्यासासाठी स्टॉक्स शॉर्टलिस्ट करा.",
+    "label": "फिल्टर्स → शॉर्टलिस्ट",
+    "source_hook": "Find stocks in 30 seconds.",
+    "source_script": "A stock screener filters thousands of stocks using your own rules. Pick your filters, tap run, get a shortlist instantly. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 3,
+    "topic": "Before buying",
+    "hook": "स्टॉकचा अभ्यास कसा कराल?",
+    "body": "कंपनीच्या नफ्यातील बदल, कर्जाचे प्रमाण आणि किमतीचा इतिहास हे तीन घटक तपासा. एका आकड्यावर अवलंबून राहू नका.",
+    "label": "नफा • कर्ज • किंमत",
+    "source_hook": "3 things to check before buying any stock.",
+    "source_script": "One: company earnings trend. Two: debt level. Three: price versus its own history. Data first, emotions later. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 4,
+    "topic": "P/E ratio",
+    "hook": "पी ई रेशो म्हणजे काय?",
+    "body": "शेअरची किंमत भागिले प्रति शेअर उत्पन्न म्हणजे पी ई रेशो. एकाच क्षेत्रातील कंपन्यांची तुलना करताना तो उपयोगी ठरतो.",
+    "label": "Price ÷ EPS",
+    "source_hook": "What is P/E ratio? Explained in 20 seconds.",
+    "source_script": "P/E is price divided by earnings per share. It shows how much investors pay for each rupee of profit. Compare it within the same sector. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 5,
+    "topic": "RSI",
+    "hook": "आर एस आय समजून घ्या",
+    "body": "आर एस आय हा शून्य ते शंभर दरम्यानचा मोमेंटम इंडिकेटर आहे. सत्तरच्या वर ओव्हरबॉट आणि तीसच्या खाली ओव्हरसोल्ड असे म्हटले जाते. तो एकटाच खरेदी विक्रीचा आधार नाही.",
+    "label": "RSI • 0–100",
+    "source_hook": "RSI explained in 20 seconds.",
+    "source_script": "RSI measures momentum from 0 to 100. Above 70 is often called overbought, below 30 oversold. It is a signal to study, not a command. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 6,
+    "topic": "Support & resistance",
+    "hook": "सपोर्ट आणि रेझिस्टन्स",
+    "body": "सपोर्ट म्हणजे जिथे किंमत घसरण थांबण्याची शक्यता दिसते अशी पातळी. रेझिस्टन्स म्हणजे वाढीस अडथळा येण्याची शक्यता असलेली पातळी. या पातळ्या तुटू शकतात.",
+    "label": "Support / Resistance",
+    "source_hook": "Support and resistance in 20 seconds.",
+    "source_script": "Support is a price level where a stock often stops falling. Resistance is where it often stops rising. Traders watch both. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 7,
+    "topic": "Free vs paid data",
+    "hook": "मोफत की सशुल्क डेटा?",
+    "body": "तुमच्या अभ्यासाला कोणता डेटा खरोखर आवश्यक आहे ते ठरवा. सुविधा, डेटाची वेळ आणि शुल्क यांची तुलना करून सदस्यत्वाचा विचार करा.",
+    "label": "डेटा • सुविधा • शुल्क",
+    "source_hook": "Stop paying for data you do not need.",
+    "source_script": "Many traders pay for tools they barely use. See what market data you actually need, and get it at a simple price. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 8,
+    "topic": "Website demo",
+    "hook": "इन्क्रेड एम टी स्क्रीनर",
+    "body": "स्क्रीनरमध्ये निकष निवडून निकालांची यादी पाहता येते. हा स्क्रीनिंग प्रक्रियेचा प्रातिनिधिक दाखला आहे. प्रत्यक्ष सुविधा वेबसाइटवर तपासा.",
+    "label": "Screening workflow",
+    "source_hook": "Watch me scan the market in 15 seconds.",
+    "source_script": "Screen record: open IncredMT, apply a filter, see results. Fast, simple, no clutter. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 9,
+    "topic": "Volume",
+    "hook": "व्हॉल्यूम का महत्त्वाचा?",
+    "body": "व्हॉल्यूम म्हणजे व्यवहार झालेल्या शेअर्सचे प्रमाण. किमतीतील बदलासोबत व्हॉल्यूम पाहिल्याने बाजारातील सहभागाचा अंदाज घेता येतो.",
+    "label": "Price + Volume",
+    "source_hook": "Why volume matters.",
+    "source_script": "Price shows direction, volume shows conviction. A move on high volume is usually more meaningful than one on low volume. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 10,
+    "topic": "Moving averages",
+    "hook": "मूव्हिंग ॲव्हरेज म्हणजे काय?",
+    "body": "गेल्या काही कालावधीतील किमतींची सरासरी म्हणजे मूव्हिंग ॲव्हरेज. पन्नास आणि दोनशे दिवसांची सरासरी अनेक अभ्यासक ट्रेंड पाहण्यासाठी वापरतात.",
+    "label": "50 / 200 day averages",
+    "source_hook": "What is a moving average?",
+    "source_script": "It smooths price into one line by averaging past prices. The 50 and 200 day averages are widely watched trend guides. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 11,
+    "topic": "Beginner mistakes",
+    "hook": "अभ्यासातील सामान्य चुका",
+    "body": "योजना नसणे, जोखीम न तपासणे, अफवांवर अवलंबून राहणे, अतिव्यवहार आणि भावनेवर निर्णय घेणे या चुका टाळण्याचा प्रयत्न करा.",
+    "label": "योजना • शिस्त • जोखीम",
+    "source_hook": "5 beginner mistakes in the stock market.",
+    "source_script": "Trading without a plan, no stop loss, following tips blindly, over-trading, and ignoring risk. Fix these first. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 12,
+    "topic": "Market cap",
+    "hook": "मार्केट कॅप म्हणजे काय?",
+    "body": "कंपनीच्या शेअरची किंमत गुणिले एकूण शेअर्स म्हणजे मार्केट कॅप. मोठ्या आणि लहान कंपन्यांची जोखीम वेगवेगळी असू शकते.",
+    "label": "Price × Shares",
+    "source_hook": "Large cap, mid cap, small cap: what is the difference?",
+    "source_script": "Market cap is share price times total shares. Larger companies tend to be steadier, smaller ones can swing more. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 13,
+    "topic": "Risk management",
+    "hook": "जोखीम व्यवस्थापन",
+    "body": "व्यवहारापूर्वी संभाव्य तोटा किती असू शकतो याचा विचार करा. जोखीम आणि उपलब्ध भांडवल यांचा स्वतंत्र अभ्यास आवश्यक आहे.",
+    "label": "Risk before return",
+    "source_hook": "The one rule every trader needs.",
+    "source_script": "Decide how much you can lose before you enter. Many traders limit risk to a small percent of capital per trade. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 14,
+    "topic": "Time saver",
+    "hook": "अभ्यास अधिक सुटसुटीत करा",
+    "body": "अनेक वेबसाइटवर माहिती शोधण्याऐवजी एकाच डॅशबोर्डवर डेटा आणि फिल्टर्स तपासा. पुढील अभ्यासासाठी स्टॉक्सची यादी तयार करा.",
+    "label": "एक डॅशबोर्ड",
+    "source_hook": "How I save 2 hours of research daily.",
+    "source_script": "Instead of opening many apps, use one dashboard for data, filters and analytics. Less noise, faster decisions. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 15,
+    "topic": "Dividend",
+    "hook": "डिव्हिडंड यील्ड म्हणजे काय?",
+    "body": "वार्षिक प्रति शेअर डिव्हिडंड भागिले शेअरची किंमत म्हणजे डिव्हिडंड यील्ड. टक्केवारीत दाखवण्यासाठी शंभरने गुणा करा.",
+    "label": "Dividend ÷ Price × 100",
+    "source_hook": "What is dividend yield?",
+    "source_script": "Dividend yield is yearly dividend divided by share price. It shows the cash return a company pays, before any price change. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 16,
+    "topic": "Gap up/down",
+    "hook": "गॅप अप आणि गॅप डाउन",
+    "body": "कालच्या बंद किमतीपेक्षा आजची सुरुवातीची किंमत मोठ्या फरकाने वर किंवा खाली असेल तर त्याला गॅप म्हणतात. बातम्या आणि निकालांचा प्रभाव असू शकतो.",
+    "label": "Previous close / Open",
+    "source_hook": "What is a gap up and gap down?",
+    "source_script": "When a stock opens well above or below yesterday close, it is called a gap. News and earnings often cause them. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 17,
+    "topic": "Myth",
+    "hook": "स्वस्त किंमत म्हणजे स्वस्त मूल्य?",
+    "body": "केवळ शेअरची किंमत कमी आहे म्हणून तो चांगल्या मूल्याचा आहे असे ठरत नाही. कंपनीचे मूल्यांकन, वाढ आणि कर्ज तपासा.",
+    "label": "Price ≠ Value",
+    "source_hook": "Myth: Cheap stocks are always good.",
+    "source_script": "A low price does not mean good value. Always compare valuation, growth and debt, not just the price tag. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 18,
+    "topic": "Data vs tips",
+    "hook": "टिप्स की डेटा?",
+    "body": "ऐकीव टिप्सऐवजी पडताळता येणाऱ्या आकडेवारीचा अभ्यास करा. डेटा समजून घेणे आणि स्वतंत्र निर्णय घेणे महत्त्वाचे आहे.",
+    "label": "पडताळता येणारा डेटा",
+    "source_hook": "Tips or data? Choose data.",
+    "source_script": "Tips come and go. Data lets you verify things yourself. Build decisions on numbers you can check. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 19,
+    "topic": "52 week high",
+    "hook": "बावन्न आठवड्यांचा उच्चांक",
+    "body": "गेल्या बावन्न आठवड्यांतील सर्वाधिक किंमत म्हणजे बावन्न आठवड्यांचा उच्चांक. तो ऐतिहासिक संदर्भ आहे, भविष्यातील वाढीची हमी नाही.",
+    "label": "52-week high",
+    "source_hook": "What does 52-week high mean?",
+    "source_script": "It is the highest price in the last year. Traders watch stocks near it to see if momentum continues or fades. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 20,
+    "topic": "Debt to equity",
+    "hook": "डेट टू इक्विटी रेशो",
+    "body": "कंपनीचे कर्ज भागिले भागधारकांचे इक्विटी मूल्य म्हणजे डेट टू इक्विटी रेशो. अधिक कर्ज आर्थिक जोखीम वाढवू शकते.",
+    "label": "Debt ÷ Equity",
+    "source_hook": "Debt to equity ratio in 20 seconds.",
+    "source_script": "It compares what a company owes with what shareholders own. A very high number can mean higher financial risk. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 21,
+    "topic": "Sector view",
+    "hook": "सेक्टर ट्रेंड कसा पाहाल?",
+    "body": "एकाच स्टॉकपुरते मर्यादित न राहता संबंधित सेक्टरमधील हालचाली तपासा. व्यापक बाजाराचा संदर्भ अभ्यासाला मदत करतो.",
+    "label": "Sector overview",
+    "source_hook": "Which sectors are moving today?",
+    "source_script": "Do not look at single stocks only. Check sector trends to see where money is flowing across the market. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 22,
+    "topic": "Routine",
+    "hook": "मार्केट अभ्यासाची दिनचर्या",
+    "body": "जागतिक बाजाराचा संदर्भ, स्क्रीनर, महत्त्वाच्या किंमत पातळ्या आणि जोखीम तपासा. अभ्यासासाठी नियमित पद्धत ठेवा.",
+    "label": "एक नियमित प्रक्रिया",
+    "source_hook": "My 5-minute morning market routine.",
+    "source_script": "Check global cues, scan your screener, note key levels, set a plan, then close the screen. Simple and repeatable. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 23,
+    "topic": "Patience",
+    "hook": "वेगापेक्षा शिस्त",
+    "body": "प्रत्येक हालचालीवर प्रतिक्रिया देण्याची गरज नाही. तुमच्या अभ्यासाच्या निकषांशी जुळणारे डेटा पॉइंट्स तपासा आणि जोखीम लक्षात ठेवा.",
+    "label": "शिस्तबद्ध अभ्यास",
+    "source_hook": "Why patience beats speed.",
+    "source_script": "Most traders lose from over-trading. Wait for setups that match your rules and skip the rest. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 24,
+    "topic": "EPS",
+    "hook": "ई पी एस म्हणजे काय?",
+    "body": "सामान्य भागधारकांसाठी उपलब्ध नफा भागिले संबंधित शेअर्सची भारित सरासरी संख्या म्हणजे ई पी एस. कालानुसार बदल तपासता येतात.",
+    "label": "Earnings per share",
+    "source_hook": "What is EPS?",
+    "source_script": "Earnings per share is company profit divided by number of shares. Rising EPS over time is a sign of growing earnings. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 25,
+    "topic": "Stop loss",
+    "hook": "स्टॉप लॉस म्हणजे काय?",
+    "body": "स्टॉप लॉस म्हणजे नुकसान मर्यादित करण्यासाठी ठरवलेली एक्झिट पातळी. गॅप किंवा कमी लिक्विडिटीमुळे ठरलेल्या किमतीत व्यवहार होईलच असे नाही.",
+    "label": "Stop loss • Risk",
+    "source_hook": "What is a stop loss?",
+    "source_script": "A stop loss is a preset exit price that limits your loss if the trade goes wrong. Decide it before you enter. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 26,
+    "topic": "Watchlist",
+    "hook": "वॉचलिस्ट कशी बनवाल?",
+    "body": "अभ्यासासाठी मर्यादित स्टॉक्सची यादी ठेवा. सेक्टरनुसार विभागणी करा आणि त्याच निकषांनुसार नियमित आढावा घ्या.",
+    "label": "Organised watchlist",
+    "source_hook": "How to build a smart watchlist.",
+    "source_script": "Keep it short. Pick 10 to 20 stocks, group them by sector, and review them daily with the same filters. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 27,
+    "topic": "Alerts",
+    "hook": "प्राइस अलर्ट म्हणजे काय?",
+    "body": "किंमत किंवा व्हॉल्यूम ठरवलेल्या पातळीवर आल्यास अलर्ट मिळू शकतो. अलर्ट म्हणजे अभ्यासाचा संकेत, खरेदी किंवा विक्रीची शिफारस नाही.",
+    "label": "Price / Volume alerts",
+    "source_hook": "Never miss a move again.",
+    "source_script": "Set alerts on price or volume so the market comes to you. No more staring at screens all day. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 28,
+    "topic": "Q&A",
+    "hook": "अभ्यासाची सुरुवात कुठून?",
+    "body": "शेअर बाजारातील मूलभूत संकल्पना समजून घ्या. वास्तविक पैसे लावण्यापूर्वी सराव, डेटा अभ्यास आणि जोखीम समजून घेण्यावर भर द्या.",
+    "label": "Learn • Practise • Review",
+    "source_hook": "You asked: where do I start?",
+    "source_script": "Learn the basics, practice with a small amount, track your trades, and use data tools to stay disciplined. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 29,
+    "topic": "Recap",
+    "hook": "महिन्याचा संक्षिप्त आढावा",
+    "body": "स्क्रीनर, आर्थिक गुणोत्तर, टेक्निकल इंडिकेटर्स, जोखीम आणि नियमित अभ्यास यांवर या महिन्यात चर्चा केली. या संकल्पना एकत्र समजून घ्या.",
+    "label": "Market learning recap",
+    "source_hook": "This month in 20 seconds.",
+    "source_script": "Screeners, ratios, risk and routine. These basics build a strong foundation. Follow for more every day. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  },
+  {
+    "day": 30,
+    "topic": "Offer / CTA",
+    "hook": "इन्क्रेड एम टी वापरून पहा",
+    "body": "मार्केट डेटा, टेक्निकल इंडिकेटर्स आणि स्टॉक स्क्रीनिंग एकाच प्लॅटफॉर्मवर. तुमच्या निकषांनुसार पुढील अभ्यासासाठी स्टॉक्स शॉर्टलिस्ट करा.",
+    "label": "Market data & analytics",
+    "source_hook": "Ready to try IncredMT?",
+    "source_script": "Market data, analytics and screening in one place. Tap the link in bio and start today. Visit the link in bio.",
+    "hashtags": "#stockmarket #trading #investing #stockmarketindia #nifty #sensex #technicalanalysis #learnstocks #IncredMT"
+  }
+]
