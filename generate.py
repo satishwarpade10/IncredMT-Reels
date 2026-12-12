@@ -17,7 +17,7 @@ LATIN = Path(os.getenv('LATIN_FONT', '/usr/share/fonts/truetype/dejavu/DejaVuSan
 SPONSOR = os.getenv('SPONSOR_NAME', '').strip()          # optional: set repo variable SPONSOR_NAME
 COVER_BAKED_LOGO = os.getenv('COVER_BAKED_LOGO', '0') == '1'  # set 1 only if the logo inside the photo differs from assets/logo.jpg
 
-OFFER = 'पहिले तीस दिवस फक्त नव्याण्णव रुपये. त्यानंतर नियमित सदस्यत्व शुल्क लागू. अधिक माहितीसाठी भेट द्या, इन्क्रेड एम टी डॉट कॉम.'
+OFFER = 'पहिले तीस दिवस फक्त 99/- रुपये. त्यानंतर नियमित सदस्यत्व शुल्क लागू. अधिक माहितीसाठी भेट द्या, इन्क्रेड एम टी डॉट कॉम.'
 RISK = 'शेअर बाजारातील गुंतवणूक बाजारातील जोखमीच्या अधीन आहे. गुंतवणुकीपूर्वी स्वतः अभ्यास करा.'
 
 
